@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colección Francisco · 3 ebooks con fuentes | Esperanza Consciente</title>
+<meta name="description" content="Lo que el Papa Francisco dijo del diablo, su vida de Flores a Roma y una guía de esperanza para días difíciles. Tres ebooks breves, con cada cita y su fuente.">
+<meta property="og:title" content="Colección Francisco · 3 ebooks con fuentes">
+<meta property="og:description" content="Lo que dijo del diablo, su vida de Flores a Roma y una guía de esperanza. Con cada cita y su fuente.">
+<meta property="og:image" content="https://esperanzaconciente9-stack.github.io/esperanzaconsciente/og-coleccion.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1730">
+<!-- Acá van el píxel de Meta y el de TikTok cuando estén las cuentas. -->
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#1b2540;background:#f6f3ec;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+.sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+
+/* Hero */
+.hero{background:radial-gradient(ellipse at 50% 0%,#2b4a80 0%,#14284a 45%,#0b1730 100%);color:#fff;text-align:center;padding:38px 0 54px}
+.marca{font-size:14px;letter-spacing:4px;color:#f5efe3;opacity:.9}
+.kicker{font:700 12px/1.4 system-ui,Arial,sans-serif;letter-spacing:3px;color:#e9c46a;text-transform:uppercase;margin-top:6px}
+.tapas{display:flex;justify-content:center;align-items:flex-end;gap:2.5%;margin:28px auto 26px;max-width:560px}
+.tapas img{width:31%;height:auto;aspect-ratio:600/960;object-fit:cover;border-radius:4px;box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.tapas img:nth-child(2){width:34%;transform:translateY(-8px)}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;margin:0 0 14px;font-weight:700}
+h1 em{color:#e9c46a;font-style:normal}
+.sub{font-size:clamp(17px,4.2vw,20px);color:#dbe4f5;max-width:600px;margin:0 auto 26px}
+.btn{display:block;width:100%;max-width:440px;margin:10px auto;padding:17px 22px;border:0;border-radius:12px;background:#e9c46a;color:#0b1730;text-decoration:none;text-align:center;font:800 18px/1.3 system-ui,Arial,sans-serif;cursor:pointer;box-shadow:0 6px 18px rgba(233,196,106,.25);transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn small{display:block;font-weight:500;font-size:13px;opacity:.8;margin-top:2px}
+.btn s{opacity:.6;font-weight:500}
+.btn.sec{background:#14284a;color:#fff;box-shadow:none}
+.btn.pronto{background:#cfd3dc;color:#5b6783;box-shadow:none;cursor:default}
+.mini{font:600 13px/1.6 system-ui,Arial,sans-serif;color:#cfd8ea;margin-top:8px}
+.mini span{white-space:nowrap}
+
+/* Secciones */
+section{padding:44px 0}
+h2{font-size:clamp(24px,5.4vw,30px);line-height:1.2;margin:0 0 8px;color:#14284a;text-align:center}
+.lead{text-align:center;color:#4a5675;margin:0 auto 26px;max-width:600px;font-size:17px}
+
+/* Tarjetas de ebooks */
+.libro{background:#fff;border-radius:16px;box-shadow:0 4px 18px rgba(20,40,74,.09);padding:22px;margin:0 0 22px;display:grid;grid-template-columns:150px 1fr;gap:22px;scroll-margin-top:16px}
+.libro img{width:100%;height:auto;aspect-ratio:600/960;object-fit:cover;border-radius:4px;box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.libro .tipo{font:700 11px system-ui,Arial,sans-serif;letter-spacing:2.5px;color:#b8892b;text-transform:uppercase}
+.libro h3{font-size:22px;line-height:1.2;margin:4px 0 8px;color:#0b1730}
+.libro p{margin:0 0 10px;color:#3b4766}
+.libro ul{margin:0 0 12px;padding-left:20px;color:#3b4766}
+.libro li{margin:4px 0}
+.libro .datos{font:13px system-ui,Arial,sans-serif;color:#6b7690;margin-bottom:10px}
+.libro .btn{margin:6px 0 0;max-width:none;font-size:16px;padding:14px 16px}
+@media (max-width:560px){.libro{grid-template-columns:1fr}.libro img{width:58%;max-width:220px;margin:0 auto}.libro .txt{text-align:left}}
+
+/* Pack */
+.pack{background:linear-gradient(160deg,#0b1730,#14284a);color:#fff;border-radius:18px;padding:30px 22px;text-align:center;border:2px solid #e9c46a;margin:10px 0}
+.pack .tag{display:inline-block;background:#e9c46a;color:#0b1730;font:800 12px system-ui,Arial,sans-serif;letter-spacing:2px;padding:5px 12px;border-radius:20px}
+.pack h2{color:#fff;margin-top:14px}
+.pack p{color:#dbe4f5;margin:0 auto 16px;max-width:520px}
+.ahorro{font:700 15px system-ui,Arial,sans-serif;color:#e9c46a}
+
+/* Confianza */
+.puntos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.punto{background:#fff;border-radius:14px;padding:18px;text-align:center;box-shadow:0 2px 10px rgba(20,40,74,.06)}
+.punto b{display:block;font-size:17px;color:#0b1730;margin:6px 0 4px}
+.punto span{font:14px/1.5 system-ui,Arial,sans-serif;color:#5b6783}
+.punto .ico{font-size:28px}
+@media (max-width:620px){.puntos{grid-template-columns:1fr}}
+.pasos{counter-reset:p;list-style:none;padding:0;max-width:560px;margin:0 auto}
+.pasos li{counter-increment:p;position:relative;padding:0 0 18px 52px;font-size:17px}
+.pasos li:before{content:counter(p);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:#14284a;color:#e9c46a;font:800 17px/36px system-ui,Arial,sans-serif;text-align:center}
+
+/* FAQ */
+details{background:#fff;border-radius:12px;padding:14px 18px;margin:10px 0;box-shadow:0 1px 6px rgba(20,40,74,.05)}
+summary{font-weight:700;cursor:pointer;color:#14284a;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:#b8892b;font-weight:400}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;color:#3b4766}
+
+footer{background:#0b1730;color:#9fb0cf;padding:30px 0 90px;font:13px/1.7 system-ui,Arial,sans-serif}
+footer b{color:#f5efe3}
+footer a{color:#e9c46a}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(11,23,48,.96);padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:9;transform:translateY(110%);transition:transform .25s}
+.sticky.on{transform:none}
+.sticky .btn{margin:0 auto;padding:13px 16px;font-size:16px}
+</style>
+</head>
+<body>
+
+<!-- =====================================================================
+  CONFIGURACIÓN: lo único que hay que tocar para empezar a vender.
+  Pegá cada link de pago de Mercado Pago entre las comillas.
+  Mientras un link esté vacío, su botón dice "Muy pronto" y no lleva a ningún lado.
+====================================================================== -->
+<script>
+window.CONFIG = {
+  links: {
+    pack:      "https://mpago.la/1qsNDNR",   // Link de pago MP: Pack 3 ebooks
+    diablo:    "",   // Link de pago MP: Lo que el Papa Francisco dijo del diablo
+    vida:      "",   // Link de pago MP: De Flores a Roma
+    esperanza: ""    // Link de pago MP: Esperanza cuando todo pesa
+  },
+  precios: {          // Precio de lanzamiento -> precio regular (pesos)
+    pack:      [19990, 26900],
+    diablo:    [9900, 12900],
+    vida:      [9900, 12900],
+    esperanza: [7900, 10900]
+  },
+  lanzamiento: true,          // false = se muestra solo el precio regular
+  finLanzamiento: "",         // ej. "27 de diciembre". Vacío = no se muestra fecha
+  entregaAutomatica: false,   // true solo si se conecta Payhip o un servidor que mande el ebook solo
+  whatsapp: "",               // ej. "5493511234567" (sin + ni espacios). Vacío = no se muestra
+  email: "esperanzaconciente9@gmail.com",
+  titular: ""                 // ej. "Nombre Apellido · CUIT 27-12345678-9"
+};
+</script>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="marca">ESPERANZA CONSCIENTE</div>
+    <div class="kicker">Colección Francisco · 3 ebooks</div>
+    <div class="tapas">
+      <img src="portada-diablo.jpg" alt="Tapa: Lo que el Papa Francisco dijo del diablo" width="600" height="960">
+      <img src="portada-vida.jpg" alt="Tapa: De Flores a Roma, la vida del Papa Francisco" width="600" height="960">
+      <img src="portada-esperanza.jpg" alt="Tapa: Esperanza cuando todo pesa" width="600" height="960">
+    </div>
+    <h1>Lo que el Papa Francisco <em>dijo, vivió y enseñó</em>, contado con fuentes</h1>
+    <p class="sub">Tres ebooks breves para leer en el celular: lo que escribió sobre el diablo, su vida de Flores a Roma y una guía de esperanza para los días difíciles.</p>
+    <a class="btn" data-buy="pack">Quiero los 3 ebooks</a>
+    <a class="btn sec" href="#ebooks" style="background:transparent;border:2px solid #e9c46a;color:#e9c46a">Ver cada ebook</a>
+    <div class="mini"><span>Pago único con Mercado Pago</span> · <span>PDF y EPUB</span> · <span data-entrega-corta></span></div>
+    <div class="mini" data-fin-lanz></div>
+  </div>
+</header>
+
+<section id="ebooks">
+  <div class="wrap">
+    <h2>Los 3 ebooks de la colección</h2>
+    <p class="lead">Cada cita es breve y lleva su fuente. Se separa lo comprobado de lo que es viral.</p>
+
+    <article class="libro" id="diablo">
+      <img src="portada-diablo.jpg" alt="Tapa: Lo que el Papa Francisco dijo del diablo" loading="lazy" width="600" height="960">
+      <div class="txt">
+        <div class="tipo">Ebook 1 · Guía verificada</div>
+        <h3>Lo que el Papa Francisco dijo del diablo</h3>
+        <p>Los titulares dijeron que «vio al diablo tres veces». Es cierto, pero incompleto. Acá está qué escribió de verdad en su diario, qué enseñó durante doce años y qué hacer con eso hoy.</p>
+        <ul>
+          <li>Las tres escenas del diario, una por una, con contexto</li>
+          <li>Lo que dijo en público sobre el diablo, con enlaces a los textos</li>
+          <li>Qué se publicó mal y qué dice realmente el texto</li>
+          <li>Cuándo no es el diablo: salud mental y ayuda profesional</li>
+        </ul>
+        <div class="datos">51 páginas · 14 capítulos · PDF y EPUB</div>
+        <a class="btn" data-buy="diablo">Comprar este ebook</a>
+      </div>
+    </article>
+
+    <article class="libro" id="vida">
+      <img src="portada-vida.jpg" alt="Tapa: De Flores a Roma, la vida del Papa Francisco" loading="lazy" width="600" height="960">
+      <div class="txt">
+        <div class="tipo">Ebook 2 · Biografía con fuentes</div>
+        <h3>De Flores a Roma: la vida del Papa Francisco</h3>
+        <p>De técnico químico en Flores a primer Papa latinoamericano. Su vida contada en orden, con fechas y fuentes: lo que se sabe, lo que se discute y lo que inventó el cine.</p>
+        <ul>
+          <li>Infancia, años jesuitas, Córdoba, Buenos Aires y el cónclave de 2013</li>
+          <li>Los temas polémicos: qué es firme, qué se discute y qué no se puede afirmar</li>
+          <li>«Los dos papas»: qué es real y qué es ficción en la película</li>
+          <li>Línea de tiempo de 1936 a 2026</li>
+        </ul>
+        <div class="datos">50 páginas · 15 capítulos · PDF y EPUB</div>
+        <a class="btn" data-buy="vida">Comprar este ebook</a>
+      </div>
+    </article>
+
+    <article class="libro" id="esperanza">
+      <img src="portada-esperanza.jpg" alt="Tapa: Esperanza cuando todo pesa" loading="lazy" width="600" height="960">
+      <div class="txt">
+        <div class="tipo">Ebook 3 · Guía práctica</div>
+        <h3>Esperanza cuando todo pesa</h3>
+        <p>Francisco decía que la esperanza no es optimismo, sino compañía. Esta guía convierte lo que enseñó en pasos concretos para un momento difícil. Sirve tengas o no fe.</p>
+        <ul>
+          <li>Ejercicios de diez minutos y un plan de 30 días</li>
+          <li>Cómo acompañar a alguien que está mal</li>
+          <li>Rezar, o callar, cuando no sale</li>
+          <li>Frases y oraciones breves para llevar</li>
+        </ul>
+        <div class="datos">49 páginas · 16 capítulos · PDF y EPUB · No reemplaza la ayuda profesional</div>
+        <a class="btn" data-buy="esperanza">Comprar este ebook</a>
+      </div>
+    </article>
+
+    <div class="pack" id="pack">
+      <span class="tag">LA MEJOR OPCIÓN</span>
+      <h2>Los 3 ebooks juntos</h2>
+      <p>«Lo que el Papa Francisco dijo del diablo», «De Flores a Roma» y «Esperanza cuando todo pesa», en un solo pago.</p>
+      <div class="ahorro" data-ahorro></div>
+      <a class="btn" data-buy="pack" style="margin-top:16px">Quiero el pack completo</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <h2>Cómo están hechos</h2>
+    <p class="lead">Sin «revelaciones» inventadas ni frases falsas de WhatsApp.</p>
+    <div class="puntos">
+      <div class="punto"><div class="ico">📑</div><b>Con fuentes</b><span>Cada cita lleva documento, fecha y enlace al texto original.</span></div>
+      <div class="punto"><div class="ico">⚖️</div><b>Sin tomar partido</b><span>Separa lo verificado, la interpretación y la controversia.</span></div>
+      <div class="punto"><div class="ico">📱</div><b>Para el celular</b><span>Capítulos cortos, pensados para leer en el colectivo.</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <h2>Cómo lo recibís</h2>
+    <p class="lead">Simple y seguro.</p>
+    <ol class="pasos">
+      <li>Tocás el botón y pagás con <b>Mercado Pago</b>: tarjeta, débito o dinero en cuenta.</li>
+      <li data-entrega-paso></li>
+      <li>Lo leés en el celular, la tablet o la compu, cuando quieras.</li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Cómo me llega el ebook?</summary><p data-entrega-faq></p></details>
+    <details><summary>¿Necesito cuenta de Mercado Pago?</summary><p>No es obligatorio: podés pagar con tarjeta de crédito o débito aunque no tengas cuenta.</p></details>
+    <details><summary>¿Quién los escribe y de dónde salen las citas?</summary><p>Los escribe Francisco Arévalo. Lee los textos del Papa Francisco, los cita en fragmentos breves con su fuente y los comenta con mirada propia. Cada dato clave lleva su enlace para que lo puedas comprobar.</p></details>
+    <details><summary>¿Hace falta ser creyente?</summary><p>No. Están pensados para quien tiene fe y para quien simplemente quiere saber qué dijo y qué hizo Francisco, con datos.</p></details>
+    <details><summary>¿Y si no me gusta?</summary><p>Tenés 7 días de garantía: escribinos y te devolvemos el dinero.</p></details>
+    <details><summary>¿Puedo comprar desde otro país?</summary><p>Por ahora el pago es con Mercado Pago, en pesos argentinos. Si estás en otro país, escribinos y te avisamos cuando habilitemos el pago internacional.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Esperanza Consciente</b> · Colección Francisco<br>
+    Esta es una obra privada de interpretación propia, escrita por Francisco Arévalo con respeto por la figura de Francisco y con la libertad que tiene la literatura para leer una vida y una palabra a su manera.<br>
+    <span data-titular></span>
+    Garantía de 7 días. Contacto: <span data-contacto></span>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn" data-buy="pack">Los 3 ebooks · <span data-precio="pack"></span></a></div>
+
+<script>
+(function(){
+  var C = window.CONFIG;
+  function $$(s){return Array.prototype.slice.call(document.querySelectorAll(s));}
+  function peso(n){return "$ " + n.toLocaleString("es-AR");}
+  function precio(k){var p=C.precios[k];return C.lanzamiento?p[0]:p[1];}
+
+  // Botones de compra
+  $$("[data-buy]").forEach(function(a){
+    var k=a.getAttribute("data-buy"), link=(C.links[k]||"").trim(), p=C.precios[k];
+    var precioTxt = C.lanzamiento ? peso(p[0])+' <s>'+peso(p[1])+'</s>' : peso(p[1]);
+    if(a.parentNode.id==="sticky"){ /* ya tiene texto */ }
+    else { a.innerHTML = a.textContent + ' · ' + precioTxt; }
+    if(link){
+      a.href = link; a.rel = "noopener";
+    } else {
+      a.classList.add("pronto"); a.removeAttribute("href");
+      a.innerHTML = a.parentNode.id==="sticky" ? "Muy pronto a la venta" : a.innerHTML + '<small>Muy pronto a la venta</small>';
+    }
+  });
+  $$("[data-precio]").forEach(function(e){e.textContent=peso(precio(e.getAttribute("data-precio")));});
+
+  // Ahorro del pack
+  var sueltos = precio("diablo")+precio("vida")+precio("esperanza");
+  var ah = document.querySelector("[data-ahorro]");
+  if(ah) ah.textContent = "Por separado: " + peso(sueltos) + " · En pack ahorrás " + peso(sueltos - precio("pack"));
+
+  // Lanzamiento
+  var fl = document.querySelector("[data-fin-lanz]");
+  if(fl){ fl.textContent = (C.lanzamiento && C.finLanzamiento) ? "Precio de lanzamiento hasta el " + C.finLanzamiento + "." : (C.lanzamiento ? "Precio de lanzamiento." : ""); }
+
+  // Entrega
+  var corta = C.entregaAutomatica ? "Descarga inmediata" : "Te llega a tu mail";
+  var paso = C.entregaAutomatica
+    ? "Apenas se aprueba el pago, te llega un mail con el link de descarga."
+    : "Te enviamos el ebook al mail de tu compra, en el día.";
+  var faq = C.entregaAutomatica
+    ? "Apenas se confirma el pago te llega un mail con el link de descarga en PDF y EPUB. Si no lo ves, revisá el spam o escribinos."
+    : "Después de pagar te lo enviamos en PDF y EPUB al mail que usaste en Mercado Pago, en el mismo día. Si no lo ves, revisá el spam o escribinos.";
+  $$("[data-entrega-corta]").forEach(function(e){e.textContent=corta;});
+  $$("[data-entrega-paso]").forEach(function(e){e.textContent=paso;});
+  $$("[data-entrega-faq]").forEach(function(e){e.textContent=faq;});
+
+  // Contacto y titular
+  var ct = document.querySelector("[data-contacto]");
+  if(ct){
+    var h = '<a href="mailto:'+C.email+'">'+C.email+'</a>';
+    if(C.whatsapp) h += ' · <a href="https://wa.me/'+C.whatsapp+'">WhatsApp</a>';
+    ct.innerHTML = h;
+  }
+  var tt = document.querySelector("[data-titular]");
+  if(tt && C.titular){ tt.innerHTML = "Titular de la tienda: " + C.titular + ".<br>"; }
+
+  // Botón fijo abajo: aparece al bajar
+  var st = document.getElementById("sticky");
+  window.addEventListener("scroll", function(){ st.classList.toggle("on", window.scrollY > 600); }, {passive:true});
+})();
+</script>
+</body>
+</html>
